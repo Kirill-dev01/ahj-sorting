@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.movie-table {
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.movie-table th,
+.movie-table td {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.movie-table th {
+    background-color: #333;
+    color: white;
+    cursor: default;
+    min-width: 80px;
+}
